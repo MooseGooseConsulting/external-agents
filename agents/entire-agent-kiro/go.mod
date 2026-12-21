@@ -2,7 +2,7 @@ module github.com/entireio/external-agents/agents/entire-agent-kiro
 
 go 1.26.0
 
-require modernc.org/sqlite v1.62.0
+require modernc.org/sqlite v1.64.0
 
 require (
 	github.com/dustin/go-humanize v1.1.0 // indirect

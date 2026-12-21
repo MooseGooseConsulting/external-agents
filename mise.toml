@@ -5,7 +5,7 @@ _.path = ["bin"]
 ruby.compile = false
 
 [tools]
-go = "1.27.4"
+go = "1.27.5"
 golangci-lint = "2.15.0"
 ruby = { version = "4.0.9", postinstall = "gem install license_finder -v 7.2.1" }
 tmux = "latest"
